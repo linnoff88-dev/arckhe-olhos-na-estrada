@@ -81,4 +81,4 @@ python3 olhos_na_estrada.py --tabela                     # 40 a 120 km/h, olhar 
 
 ---
 
-Grátis no [arckhe](https://arckhe), direto na internet.
+Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-olhos-na-estrada), direto na internet.

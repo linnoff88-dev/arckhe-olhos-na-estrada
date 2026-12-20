@@ -39,7 +39,7 @@ Casos: 80 km/h = 22,2 m/s; 2 s a 80 km/h = 44,4 m; reação de 1 s com 32% = 0,6
 
 ## 4. A calculadora (kit/calculadora/index.html)
 
-Uma página só, sem build: quatro `<input type="range">` (velocidade, olhar, reação, ganho), a mesma conta em JavaScript (`kmh/3.6`), resultado grande em amarelo. Cores do padrão INEMA (`--bg #0c0c10`, `--amb #FACC15`). O aviso de que os 32% são do fabricante fica na própria página.
+Uma página só, sem build: quatro `<input type="range">` (velocidade, olhar, reação, ganho), a mesma conta em JavaScript (`kmh/3.6`), resultado grande em amarelo. Cores do padrão ARCKHÉ AI (`--bg #0c0c10`, `--amb #FACC15`). O aviso de que os 32% são do fabricante fica na própria página.
 
 ## 5. O checklist
 

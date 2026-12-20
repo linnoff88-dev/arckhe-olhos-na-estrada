@@ -1,6 +1,6 @@
 # 🏍️ Olhos na estrada
 
-[![Olhos na estrada](guia/assets/banner.jpg)](https://inematds.github.io/olhos-na-estrada/guia/)
+[![Olhos na estrada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,22 +10,22 @@ Olhos na estrada é um kit gratuito para quem anda de moto e usa o GPS do celula
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/olhos-na-estrada/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/guia/**
 
-Calculadora no navegador: **https://inematds.github.io/olhos-na-estrada/kit/calculadora/**
+Calculadora no navegador: **https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/kit/calculadora/**
 
 🎬 Vídeo: https://youtube.com/shorts/ChS5jiDCXEs
 
 ## Para começar, cole este pedido na sua IA (Claude Code ou Codex)
 
 ```
-Leia o repositório https://github.com/inematds/olhos-na-estrada (o README, o kit/olhos_na_estrada.py e o kit/checklist-antes-de-comprar.md). Me explique em linguagem simples o que ele faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me pergunte a velocidade em que eu costumo andar de moto e quantos segundos eu olho o celular de cada vez, rode a conta e me diga quantos metros eu ando sem ver a estrada. Se eu estiver pensando em comprar um capacete com tela na viseira, passe o checklist comigo, item por item, e me diga o que eu ainda preciso perguntar ao vendedor. Lembre que o "até 32% mais rápido" é afirmação do fabricante, não teste independente.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-olhos-na-estrada (o README, o kit/olhos_na_estrada.py e o kit/checklist-antes-de-comprar.md). Me explique em linguagem simples o que ele faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me pergunte a velocidade em que eu costumo andar de moto e quantos segundos eu olho o celular de cada vez, rode a conta e me diga quantos metros eu ando sem ver a estrada. Se eu estiver pensando em comprar um capacete com tela na viseira, passe o checklist comigo, item por item, e me diga o que eu ainda preciso perguntar ao vendedor. Lembre que o "até 32% mais rápido" é afirmação do fabricante, não teste independente.
 ```
 
 ## Quer só usar, sem instalar? · Onde baixar?
 
-- **Sem instalar:** a [calculadora](https://inematds.github.io/olhos-na-estrada/kit/calculadora/) abre no navegador, inclusive no celular. O [checklist](kit/checklist-antes-de-comprar.md) é só ler.
-- **Onde baixar:** não há instalador. O kit é este repositório: https://github.com/inematds/olhos-na-estrada
+- **Sem instalar:** a [calculadora](https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/kit/calculadora/) abre no navegador, inclusive no celular. O [checklist](kit/checklist-antes-de-comprar.md) é só ler.
+- **Onde baixar:** não há instalador. O kit é este repositório: https://github.com/linnoff88-dev/arckhe-olhos-na-estrada
 
 ## O que se sabe do capacete com GPS na viseira
 
@@ -41,7 +41,7 @@ Leia o repositório https://github.com/inematds/olhos-na-estrada (o README, o ki
 **Pré-requisitos:** Python 3.8 ou mais novo (testado com Python 3.12 em Linux, 18/12/2026). Sem dependências externas.
 
 ```bash
-git clone https://github.com/inematds/olhos-na-estrada
+git clone https://github.com/linnoff88-dev/arckhe-olhos-na-estrada
 cd olhos-na-estrada/kit
 python3 -m unittest -v                                   # 10 testes
 python3 olhos_na_estrada.py --kmh 80 --olhar 2           # 44.4 m sem ver a estrada
@@ -72,13 +72,13 @@ python3 olhos_na_estrada.py --tabela                     # 40 a 120 km/h, olhar 
 | 1 | O vídeo do capacete com GPS na viseira é publicado no canal | vigia do explicavideo | ⚙️ script |
 | 2 | O vídeo vira projeto: busca de projeto do mesmo assunto, decisão (novo) | `projeto "<assunto>"` | 🤖 `claude -p` |
 | 3 | Kit: conta + testes + calculadora + checklist | `cd kit && python3 -m unittest -v` | 🤖 `claude -p` |
-| 4 | Guia PT/EN/ES no padrão INEMA | `novo-guia.py olhos-na-estrada --monta` / `--idiomas` | 🤖 `claude -p` |
+| 4 | Guia PT/EN/ES no padrão ARCKHÉ AI | `novo-guia.py olhos-na-estrada --monta` / `--idiomas` | 🤖 `claude -p` |
 | 5 | Conferência do padrão e revisor independente | `pronto-para-revisar.py olhos-na-estrada` | ⚙️ script + 🤖 revisor |
 | 6 | Publicar: commit + push, GitHub Pages pelo Actions | `git push` | 🤖 `claude -p` |
-| 7 | Card no portal inema.club | skill `atualiza-portal` | 🤖 `claude -p` |
+| 7 | Card no portal arckhe | skill `atualiza-portal` | 🤖 `claude -p` |
 | 8 | Vídeos do guia entram sozinhos quando publicados | `~/projetos/guia-videos` (timer 30 min) | ⚙️ timer |
 | 9 | Ajustes e aprovação | — | 🧠 sessão com o Nei |
 
 ---
 
-Grátis no [inema.club](https://inema.club), direto na internet.
+Grátis no [arckhe](https://arckhe), direto na internet.

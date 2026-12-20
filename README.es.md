@@ -1,6 +1,6 @@
 # 🏍️ Ojos en el camino
 
-[![Ojos en el camino](guia/assets/banner-es.jpg)](https://inematds.github.io/olhos-na-estrada/guia/es/)
+[![Ojos en el camino](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,22 +10,22 @@ Ojos en el camino es un kit gratuito para quienes andan en moto y usan el GPS de
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio y paso a paso) **https://inematds.github.io/olhos-na-estrada/guia/es/**
+Guía completa (página de inicio y paso a paso) **https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/guia/es/**
 
-Calculadora en el navegador **https://inematds.github.io/olhos-na-estrada/kit/calculadora/** (en portugués)
+Calculadora en el navegador **https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/kit/calculadora/** (en portugués)
 
 🎬 Video https://youtube.com/shorts/ChS5jiDCXEs
 
 ## Para empezar, pega esta solicitud en tu IA (Claude Code o Codex)
 
 ```
-Lee el repositorio https://github.com/inematds/olhos-na-estrada (el README, kit/olhos_na_estrada.py y kit/checklist-antes-de-comprar.md). Explícame en palabras sencillas qué hace. Espera mi autorización antes de instalar o cambiar cualquier cosa. Cuando te dé permiso, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Después, pregúntame a qué velocidad suelo andar en moto y cuántos segundos miro el celular cada vez. Haz el cálculo y dime cuántos metros recorro sin mirar el camino. Si estoy pensando en comprar un casco con pantalla en el visor, repasa conmigo la lista de verificación punto por punto y dime qué me falta preguntarle al vendedor. Recuerda que lo de «hasta 32% más rápido» es una afirmación del fabricante que no ha sido verificada mediante una prueba independiente.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-olhos-na-estrada (el README, kit/olhos_na_estrada.py y kit/checklist-antes-de-comprar.md). Explícame en palabras sencillas qué hace. Espera mi autorización antes de instalar o cambiar cualquier cosa. Cuando te dé permiso, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Después, pregúntame a qué velocidad suelo andar en moto y cuántos segundos miro el celular cada vez. Haz el cálculo y dime cuántos metros recorro sin mirar el camino. Si estoy pensando en comprar un casco con pantalla en el visor, repasa conmigo la lista de verificación punto por punto y dime qué me falta preguntarle al vendedor. Recuerda que lo de «hasta 32% más rápido» es una afirmación del fabricante que no ha sido verificada mediante una prueba independiente.
 ```
 
 ## ¿Solo quieres usarlo sin instalar nada? · ¿Dónde descargarlo?
 
-- **Sin instalar nada.** La [calculadora](https://inematds.github.io/olhos-na-estrada/kit/calculadora/) (en portugués) se abre en el navegador, incluso en el celular. Puedes leer directamente la [lista de verificación](kit/checklist-antes-de-comprar.md) (en portugués).
-- **Dónde descargarlo.** El kit está disponible en este repositorio y se distribuye sin instalador. https://github.com/inematds/olhos-na-estrada
+- **Sin instalar nada.** La [calculadora](https://linnoff88-dev.github.io/arckhe-olhos-na-estrada/kit/calculadora/) (en portugués) se abre en el navegador, incluso en el celular. Puedes leer directamente la [lista de verificación](kit/checklist-antes-de-comprar.md) (en portugués).
+- **Dónde descargarlo.** El kit está disponible en este repositorio y se distribuye sin instalador. https://github.com/linnoff88-dev/arckhe-olhos-na-estrada
 
 ## Qué se sabe del casco con GPS en el visor
 
@@ -41,7 +41,7 @@ Lee el repositorio https://github.com/inematds/olhos-na-estrada (el README, kit/
 Se requiere Python 3.8 o posterior (probado con Python 3.12 en Linux, 18/12/2026). Sin dependencias externas.
 
 ```bash
-git clone https://github.com/inematds/olhos-na-estrada
+git clone https://github.com/linnoff88-dev/arckhe-olhos-na-estrada
 cd olhos-na-estrada/kit
 python3 -m unittest -v                                   # 10 pruebas
 python3 olhos_na_estrada.py --kmh 80 --olhar 2           # 44.4 m sin mirar el camino
@@ -72,13 +72,13 @@ python3 olhos_na_estrada.py --tabela                     # 40 a 120 km/h, mirada
 | 1 | Se publica en el canal el video del casco con GPS en el visor | monitor de explicavideo | ⚙️ script |
 | 2 | El video se convierte en un proyecto. Se buscan proyectos sobre el mismo tema y se decide crear uno nuevo | `projeto "<assunto>"` | 🤖 `claude -p` |
 | 3 | Se arma el kit con el cálculo, las pruebas, la calculadora y la lista de verificación | `cd kit && python3 -m unittest -v` | 🤖 `claude -p` |
-| 4 | Se prepara la guía en PT/EN/ES según el estándar de INEMA | `novo-guia.py olhos-na-estrada --monta` / `--idiomas` | 🤖 `claude -p` |
+| 4 | Se prepara la guía en PT/EN/ES según el estándar de ARCKHÉ AI | `novo-guia.py olhos-na-estrada --monta` / `--idiomas` | 🤖 `claude -p` |
 | 5 | Se verifica el cumplimiento del estándar y se realiza una revisión independiente | `pronto-para-revisar.py olhos-na-estrada` | ⚙️ script + 🤖 revisor |
 | 6 | Se publica con commit y push. GitHub Pages se actualiza mediante Actions | `git push` | 🤖 `claude -p` |
-| 7 | Se agrega una tarjeta al portal inema.club | skill `atualiza-portal` | 🤖 `claude -p` |
+| 7 | Se agrega una tarjeta al portal arckhe | skill `atualiza-portal` | 🤖 `claude -p` |
 | 8 | Los videos se agregan automáticamente a la guía cuando se publican | `~/projetos/guia-videos` (temporizador de 30 min) | ⚙️ temporizador |
 | 9 | Ajustes y aprobación | — | 🧠 sesión con Nei |
 
 ---
 
-Gratis en [inema.club](https://inema.club), directamente en internet.
+Gratis en [arckhe](https://arckhe), directamente en internet.
